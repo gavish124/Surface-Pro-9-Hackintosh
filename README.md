@@ -24,7 +24,7 @@ Please be aware that all  `PlatformInfo`  and  `SMBIOS`  information was removed
 
 The `AirportItlwm` kext in this repo's EFI folder is [Laobamac's patched AirportItlwm kext](https://github.com/laobamac/itlwm) for macOS Tahoe. If you are installing macOS Sequoia, please use the patched `AirportItlwm` kext for Sequoia.
 
-You can enable Multi-touch and Pen support with the guide you can access below
+You can enable Multi-touch and Pen support with the guide `Set up Multi-touch and Pen support` below.
 
 <details>  
 <summary>What works</summary>
@@ -58,9 +58,9 @@ You can enable Multi-touch and Pen support with the guide you can access below
  </details>
 
 <details>
-<summary>Set up multi-touch and the Surface Pen</summary>
+<summary>Set up Multi-touch and Pen support</summary>
 
-## Set up multi-touch and the Surface Pen
+## Set up Multi-touch and Pen support
 
 Multi-touch gestures and Pen support need a small helper, `surface-touchd`, which you need to install manually in your macOS install.
 
