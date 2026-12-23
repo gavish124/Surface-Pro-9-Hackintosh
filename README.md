@@ -1,4 +1,5 @@
 
+
 # Surface-Pro-9-Hackintosh
 macOS on the Microsoft Surface Pro 9 with patches
 
@@ -12,7 +13,8 @@ macOS on the Microsoft Surface Pro 9 with patches
  - 11/14/26 - Update WhateverXe kext to [patched 0.8.2](https://github.com/gavish124/WhateverXe/releases/tag/0.8.2-ADL-Surface-Optimized) (made by me). Replace BigSurface kext with [WIP kext](https://github.com/Lulurala3119/BigSurface-for-Surface-Laptop-5) optimized for Surface Laptop 5 thanks to [Lulurala3119](https://github.com/Lulurala3119)
  - 11/19/26 - Add an ACPI patch that changes the FADT preferred power profile from tablet to mobile, so System Settings shows Battery instead of Energy
  - 11/25/26 - Update [patched WhateverXe 0.8.2](https://github.com/gavish124/WhateverXe/releases/tag/0.8.2-ADL-Surface-Optimized) kext to [official WhateverXe 0.8.5](https://github.com/b00t0x/WhateverXe/releases/tag/0.8.5)
- - 12/12/26 - Replace BigSurface kext with [BigSurfacePlus 1.0.0](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.0) (made by me, based on official [BigSurface](https://github.com/Xiashangning/BigSurface)). Fix touchscreen, multi-touch, Surface Pen, power & volume buttons and type cover hotswap. Update WhateverXe kext to [official WhateverXe 0.9.0](https://github.com/b00t0x/WhateverXe/releases/tag/0.9.0)
+ - 12/21/26 - Replace BigSurface kext with [BigSurfacePlus 1.0.1](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.1) (made by me, based on official [BigSurface](https://github.com/Xiashangning/BigSurface)). Fix touchscreen, multi-touch, Surface Pen, power & volume buttons and type cover hotswap. Update WhateverXe kext to [official WhateverXe 0.9.0](https://github.com/b00t0x/WhateverXe/releases/tag/0.9.0)
+ - 12/22/26 - Update [official WhateverXe](https://github.com/b00t0x/WhateverXe/releases/tag/0.9.0) kext to [patched WhateverXe 0.9.0](https://github.com/gavish124/WhateverXe/releases/tag/0.9.0-ADL-Surface-Optimized). Fix 120 Hz, connecting monitors after macOS has booted, fewer cursor artifacts (somewhat), graphics speed follows the load. Update BigSurface kext to [BigSurfacePlus 1.0.2](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.2). Fix thermal control.
 
 ## Tested macOS versions
 
@@ -39,7 +41,9 @@ You can enable Multi-touch and Pen support with the guide `Set up Multi-touch an
  - Battery Status
  - Touchscreen with one finger out of the box
  - Multi-touch gestures and Surface Pen, after installing `surface-touchd` from the [latest BigSurfacePlus release](https://github.com/gavish124/BigSurfacePlus/releases/) inside macOS
- - External monitor over if connected before startup
+ - External monitor over USB-C
+ - 120 Hz at boot
+ - Fan and heat control
 
  </details>
 
@@ -49,10 +53,9 @@ You can enable Multi-touch and Pen support with the guide `Set up Multi-touch an
 ## What needs some more work
  
  - Sleep
- - Connecting an external monitor while macOS is running
  - Surface Pen eraser
  - Automatic brightness
- - GPU issues (i.e. cursor artifacting, 120 Hz issues)
+ - GPU issues (rare graphics hangs, some cursor artifacts)
  - USB mapping
 
  </details>
@@ -89,7 +92,9 @@ sudo zsh ~/Downloads/surface-touchd-1.0.0/install.sh uninstall
  
 ## Issues when using 120 Hz
  
-At the moment, switching to 120 Hz is not working well as the display fails to initialize with 120 Hz with acceleration, but has no problem initializing at 60 Hz and changing to 120 Hz after boot, or booting 120 Hz without acceleration via the `-wex-noaccel` boot-arg.
+With the patched WhateverXe 0.9.0, the display starts at 120 Hz. This is new and has only been tested on a few startups.
+
+If the built-in display stays dark, connect an external monitor and set the built-in display to 60 Hz, or start without acceleration with the `-wex-noaccel` boot-arg.
 
  </details>
 
