@@ -15,7 +15,7 @@ macOS on the Microsoft Surface Pro 9 with patches
  - 11/25/26 - Update [patched WhateverXe 0.8.2](https://github.com/gavish124/WhateverXe/releases/tag/0.8.2-ADL-Surface-Optimized) kext to [official WhateverXe 0.8.5](https://github.com/b00t0x/WhateverXe/releases/tag/0.8.5)
  - 12/21/26 - Replace BigSurface kext with [BigSurfacePlus 1.0.1](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.1) (made by me, based on official [BigSurface](https://github.com/Xiashangning/BigSurface)). Fix touchscreen, multi-touch, Surface Pen, power & volume buttons and type cover hotswap. Update WhateverXe kext to [official WhateverXe 0.9.0](https://github.com/b00t0x/WhateverXe/releases/tag/0.9.0)
  - 12/22/26 - Update [official WhateverXe](https://github.com/b00t0x/WhateverXe/releases/tag/0.9.0) kext to [patched WhateverXe 0.9.0](https://github.com/gavish124/WhateverXe/releases/tag/0.9.0-ADL-Surface-Optimized). Fix 120 Hz, connecting monitors after macOS has booted, fewer cursor artifacts (somewhat), graphics speed follows the load. Update BigSurface kext to [BigSurfacePlus 1.0.2](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.2). Fix thermal control.
- - 12/25/26 - Update BigSurface kext to [BigSurfacePlus 1.0.3](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.3). Fix automatic brightness. Remove boot-args that no longer do anything
+ - 12/25/26 - Update BigSurface kext to [BigSurfacePlus 1.0.4](https://github.com/gavish124/BigSurfacePlus/releases/tag/v1.0.4). Fix automatic brightness, remove boot-args that no longer do anything, add motion sensors and Vehicle Motion Cues
 
 ## Tested macOS versions
 
@@ -46,6 +46,7 @@ You can enable Multi-touch and Pen support with the guide `Set up Multi-touch an
  - 120 Hz at boot
  - Fan and heat control
  - Automatic brightness
+ - Vehicle Motion Cues (System Settings > Accessibility > Motion, or Control Center)
 
  </details>
 
