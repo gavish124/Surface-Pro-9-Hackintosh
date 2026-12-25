@@ -1026,7 +1026,7 @@
 				<key>bluetoothInternalControllerInfo</key>
 				<data>AAAAAAAAAAAAAAAAAAA=</data>
 				<key>boot-args</key>
-				<string>-v -allow3d -disablegfxfirmware -igfxdvmt -wex-adlp-edp keepsyms=1 msgbuf=4194304 shda-lang=en -wex-reset-restore -wex-no-multicontext</string>
+				<string>-v -allow3d -disablegfxfirmware -igfxdvmt keepsyms=1 msgbuf=4194304 shda-lang=en</string>
 				<key>csr-active-config</key>
 				<data>AwgAAA==</data>
 				<key>prev-lang:kbd</key>
