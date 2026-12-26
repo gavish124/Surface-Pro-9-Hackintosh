@@ -386,6 +386,8 @@
 				<string>built-in</string>
 				<key>built-in</key>
 				<data>AA==</data>
+				<key>enable-backlight-smoother</key>
+				<data>AQAAAA==</data>
 				<key>framebuffer-patch-enable</key>
 				<data>AQAAAA==</data>
 				<key>framebuffer-stolenmem</key>
